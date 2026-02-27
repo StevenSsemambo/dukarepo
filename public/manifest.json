@@ -1,0 +1,27 @@
+{
+  "short_name": "DukaPOS",
+  "name": "DukaPOS - Smart Point of Sale",
+  "description": "The complete POS system for Ugandan retail shops. Track sales, manage stock, monitor customer credit.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#3730A3",
+  "background_color": "#0C0F1A",
+  "categories": ["business", "finance", "productivity"],
+  "lang": "en-UG",
+  "scope": "/"
+}
